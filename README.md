@@ -1,2 +1,2 @@
-Loop Around.terms
+Blocks & Ball Terms of Service
 ===================
